@@ -1,1 +1,1 @@
-importScripts("https://onesignal.com");
+importScripts(atob("aHR0cHM6Ly9jZG4ub25lc2lnbmFsLmNvbS9zZGtzL3dlYi92MTYvT25lU2lnbmFsU0RLLnN3Lmpz"));
